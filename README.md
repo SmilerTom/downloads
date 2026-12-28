@@ -5,7 +5,7 @@
 | 软件 | Windows | Mac | Android | 说明 |
 |---|---|---|---|---|
 | ierp 1.2.0 | [下载 exe](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.2.0/ierp-1.2.0.exe) | [下载 dmg](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.2.0/ierp-1.2.0.dmg) | | 贸易批发 ERP 客户端，要有公司分配的账号才能登录 |
-| iMusic 1.26.12.28(18:20) | | [下载 dmg](https://github.com/SmilerTom/downloads/releases/download/imusic-v1.26.12.28.1820/iMusic-1.26.12.28.1820.dmg) | [下载 apk](https://github.com/SmilerTom/downloads/releases/download/imusic-v1.26.12.28.1820/iMusic-1.26.12.28.1820.apk) | DJ 舞曲播放器，会自动检查更新。目前每首歌只能放约 12 秒的片段 |
+| iMusic 1.26.12.28(23:33) | | [下载 dmg](https://github.com/SmilerTom/downloads/releases/download/imusic-v1.26.12.28.2333/iMusic-1.26.12.28.2333.dmg) | [下载 apk](https://github.com/SmilerTom/downloads/releases/download/imusic-v1.26.12.28.2333/iMusic-1.26.12.28.2333.apk) | DJ 舞曲播放器，会自动检查更新。目前每首歌只能放约 12 秒的片段 |
 
 ## 第一次打开被系统拦住
 

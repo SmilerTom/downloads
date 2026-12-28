@@ -4,7 +4,7 @@
 
 | 软件 | Windows | Mac | 说明 |
 |---|---|---|---|
-| ierp 1.1.0 | [下载 exe](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.1.0/ierp-1.1.0.exe) | [下载 dmg](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.1.0/ierp-1.1.0.dmg) | 贸易批发 ERP 客户端，要有公司分配的账号才能登录 |
+| ierp 1.2.0 | [下载 exe](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.2.0/ierp-1.2.0.exe) | [下载 dmg](https://github.com/SmilerTom/downloads/releases/download/ierp-v1.2.0/ierp-1.2.0.dmg) | 贸易批发 ERP 客户端，要有公司分配的账号才能登录 |
 
 ## 第一次打开被系统拦住
 
